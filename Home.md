@@ -9,6 +9,12 @@ Homepage: [www.ydlearning.com](https://ydlearning.com/)
 
 Wikipage: [wiki](https://github.com/YoungAndDigitalLearning/ydl/wiki)
 
+Rest-API: [api](https://api.ydlearning.com/)
+
+API-Documentation: 
+[swagger](https://api.ydlearning.com/)
+[redoc](https://api.ydlearning.com/redoc/)
+
 ## Modules
 
 - [Main](https://github.com/YoungAndDigitalLearning/ydl)
